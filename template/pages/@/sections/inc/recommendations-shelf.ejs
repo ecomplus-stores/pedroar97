@@ -23,6 +23,7 @@ if (Array.isArray(productIds) && productIds.length) {
     const search = new _.EcomSearch()
     await search.setProductIds(productIds).fetch()
     const items = search.getItems()
+      .filter(item => item.available && _.ecomUtils.inStock(item))
     %>
     <%- await include('@/sections/inc/products-carousel', {
       _, opt: { items, title, showcaseType }
