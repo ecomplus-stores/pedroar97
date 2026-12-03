@@ -47,6 +47,7 @@ if (opt.collection_ids) {
         resolve({
           title,
           items: search.getItems()
+            .filter(item => item.available && _.ecomUtils.inStock(item))
         })
       })
     }
