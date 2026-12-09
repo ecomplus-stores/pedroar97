@@ -2,6 +2,31 @@
   publish = "publish"
   functions = "functions-zip"
 
+# 301: nova arvore de categorias (manter antes do catch-all do SSR)
+[[redirects]]
+  from = "/face/demaquilante-maquiagem"
+  to = "/skin-care/demaquilante"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/skin-care/acessorios"
+  to = "/esponjas-e-acessorios"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pinceis-maquiagem"
+  to = "/pinceis"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/sobrancelhas"
+  to = "/olhos/sobrancelhas"
+  status = 301
+  force = true
+
 [[redirects]]
   from = "/*"
   to = "/.netlify/functions/ssr?slug=:splat"
