@@ -254,12 +254,6 @@
     </url>
   
     <url>
-      <loc>https://www.migasuamake.com.br/face/demaquilante-maquiagem</loc>
-      <changefreq>weekly</changefreq>
-      <priority>0.8</priority>
-    </url>
-  
-    <url>
       <loc>https://www.migasuamake.com.br/olhos/pigmento</loc>
       <changefreq>weekly</changefreq>
       <priority>0.8</priority>
@@ -4268,6 +4262,12 @@
     </url>
   
     <url>
+      <loc>https://www.migasuamake.com.br/pages/termos</loc>
+      <changefreq>monthly</changefreq>
+      <priority>0.7</priority>
+    </url>
+  
+    <url>
       <loc>https://www.migasuamake.com.br/pages/privacidade</loc>
       <changefreq>monthly</changefreq>
       <priority>0.7</priority>
@@ -4275,12 +4275,6 @@
   
     <url>
       <loc>https://www.migasuamake.com.br/pages/trocas</loc>
-      <changefreq>monthly</changefreq>
-      <priority>0.7</priority>
-    </url>
-  
-    <url>
-      <loc>https://www.migasuamake.com.br/pages/termos</loc>
       <changefreq>monthly</changefreq>
       <priority>0.7</priority>
     </url>
@@ -4298,15 +4292,15 @@
     </url>
   
     <url>
-      <loc>https://www.migasuamake.com.br/</loc>
-      <changefreq>daily</changefreq>
-      <priority>1</priority>
-    </url>
-  
-    <url>
       <loc>https://www.migasuamake.com.br/blog</loc>
       <changefreq>weekly</changefreq>
       <priority>0.8</priority>
+    </url>
+  
+    <url>
+      <loc>https://www.migasuamake.com.br/</loc>
+      <changefreq>daily</changefreq>
+      <priority>1</priority>
     </url>
   
     <url>
