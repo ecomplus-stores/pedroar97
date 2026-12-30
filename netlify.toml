@@ -1,0 +1,257 @@
+[build]
+  publish = "publish"
+  functions = "functions-zip"
+
+# 301: nova arvore de categorias (manter antes do catch-all do SSR)
+[[redirects]]
+  from = "/face/demaquilante-maquiagem"
+  to = "/skin-care/demaquilante"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/skin-care/acessorios"
+  to = "/esponjas-e-acessorios"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pinceis-maquiagem"
+  to = "/pinceis"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/sobrancelhas"
+  to = "/olhos/sobrancelhas"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/face"
+  to = "/pele"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/face/base-maquiagem"
+  to = "/pele/base"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/face/blush-facial"
+  to = "/pele/blush"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/face/bruma-facial"
+  to = "/pele/bruma"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/face/contorno"
+  to = "/pele/contorno"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/face/corretivo-maquiagem"
+  to = "/pele/corretivo"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/face/fixador-maquiagem"
+  to = "/pele/fixador"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/face/iluminador"
+  to = "/pele/iluminador"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/face/po-facial"
+  to = "/pele/po-facial"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/face/primer-maquiagem"
+  to = "/pele/primer"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pinceis-maquiagem/pincel-base"
+  to = "/pinceis/pincel-base"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pinceis-maquiagem/pincel-blush-contorno"
+  to = "/pinceis/pincel-blush-contorno"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pinceis-maquiagem/pincel-iluminador"
+  to = "/pinceis/pincel-iluminador"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pinceis-maquiagem/pincel-po"
+  to = "/pinceis/pincel-po"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pinceis-maquiagem/pincel-sobrancelhas"
+  to = "/pinceis/pincel-sobrancelhas"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pinceis-maquiagem/pincel-sombra"
+  to = "/pinceis/pincel-sombra"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/paletas-maquiagem"
+  to = "/paletas"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/paletas-maquiagem/paleta-blush"
+  to = "/paletas/paleta-blush"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/paletas-maquiagem/paleta-contorno"
+  to = "/paletas/paleta-contorno"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/paletas-maquiagem/paleta-iluminador"
+  to = "/paletas/paleta-iluminador"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/paletas-maquiagem/paleta-po"
+  to = "/paletas/paleta-po"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/paletas-maquiagem/paleta-sombras"
+  to = "/paletas/paleta-sombras"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/labios/esfoliante-labial"
+  to = "/labios/esfoliante"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/labios/gloss-brilho-labial"
+  to = "/labios/gloss-brilho"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/labios/hidratante-balm-labial"
+  to = "/labios/hidratante-balm"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/labios/lapis-labial"
+  to = "/labios/lapis"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/corpo-e-banho/esfoliantes"
+  to = "/corpo-e-banho/esfoliante"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/corpo-e-banho/hidratantes"
+  to = "/corpo-e-banho/hidratante"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/corpo-e-banho/sabonetes"
+  to = "/corpo-e-banho/sabonete"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/*"
+  to = "/.netlify/functions/ssr?slug=:splat"
+  status = 200
+
+[[headers]]
+  for = "/storefront.*"
+  [headers.values]
+    Cache-Control = "public, max-age=3600"
+
+[[headers]]
+  for = "/storefront.*.*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000"
+
+[[headers]]
+  for = "/storefront.js"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"
+
+[[headers]]
+  for = "/storefront.css"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"
+
+[[headers]]
+  for = "/checkout.*"
+  [headers.values]
+    Cache-Control = "public, max-age=3600"
+
+[[headers]]
+  for = "/checkout.js"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"
+
+[[headers]]
+  for = "/chunk.*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"
+
+[[headers]]
+  for = "/chunk.*.*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000"
+
+[[headers]]
+  for = "/img/*"
+  [headers.values]
+    Cache-Control = "public, max-age=300, s-maxage=60, must-revalidate"
+
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=86400, s-maxage=600"
